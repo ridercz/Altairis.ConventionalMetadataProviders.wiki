@@ -9,7 +9,7 @@ The purpose of **Altairis Conventional Metadata Providers** is to allow specifyi
   * Null display text
   * Display format string
   * Edit format string
-* Intelligent convention-based validation metadata for all standard velidation attributes.
+* Intelligent convention-based validation metadata for all standard validation attributes.
 
 ## How to use
 
