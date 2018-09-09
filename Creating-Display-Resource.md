@@ -34,8 +34,8 @@ Suffix | Name | Comment
 
 In typical usage, you have the metadata based on property names and the properties are repeated across different viewmodels. So your typical resource files would have keys named only by properties. In rare cases where the property names will clash, you can use more specific key names. See for example the following resource file:
 
-Key | Value
---- | -----
+Name | Value
+---- | -----
 `Title` | Title
 `Title_Placeholder` | ie. Mr. or Mrs.
 `BookModel_Title_Placeholder` | Book title
