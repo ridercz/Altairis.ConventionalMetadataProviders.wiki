@@ -8,13 +8,13 @@ First of all, install the NuGet package [`Altairis.ConventionalMetadataProviders
 
 ## Create the resource files
 
-See [Creating Display Resource](Creating-Display-Resource) and [Creating Validation Resource](Creating-Validation-Resource) for information on how to create resource files.
+See [Creating Display Resource](Creating-Display-Resource), [Creating Validation Resource](Creating-Validation-Resource) and [Creating Binding Resource](Creating-Binding-Resource) for information on how to create resource files.
 
 ## Configure the providers
 
 The configuration is done when calling the `AddMvc` method in `Startup.ConfigureServices`. 
 
-The simplest initialization will use the `Resources.Display` resource for display metadata and default embedded resource file for validation messages:
+The simplest initialization will use the `Resources.Display` resource for display metadata and default embedded resource files for validation and binding messages:
 
 ```cs
 public void ConfigureServices(IServiceCollection services) {
@@ -24,6 +24,14 @@ public void ConfigureServices(IServiceCollection services) {
 }
 ```
 
-> The default embedded resource file contains validation messages for all standard .NET validation attributes (like `[Required]`). At time of writing it's available in English and Czech languages. Pull requests for other translations are welcome, see [`DefaultValidationMessages.*.resx`](https://github.com/ridercz/Altairis.ConventionalMetadataProviders/tree/master/Altairis.ConventionalMetadataProviders/Resources).
+> The default embedded resource files contains validation messages for all standard .NET validation attributes (like `[Required]`) and binding messages. See [Supported Languages](Supported-Languages) for more info.
 
-If you want to specify custom resource file for both display and validation metadata, use different overloads to specify additional resource types.
+If you want to specify custom resource file also for validation and binding errors, use different overloads to specify additional resource types, ie.:
+
+```cs
+public void ConfigureServices(IServiceCollection services) {
+    services.AddMvc(options => {
+        options.SetConventionalMetadataProviders<Resources.Display, Resources.Validation, Resources.Binding>();
+    });
+}
+```

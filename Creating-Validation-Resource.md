@@ -1,3 +1,8 @@
+This resource file contains messages for validation attributes. You have to create the resources in two cases:
+
+* Your language is not [supported by default](Supported-Languages). In such case, please send pull request with the new translation.
+* You are using custom validation attributes. Then you have to add messages for them.
+
 The general principle for creating validation resources is similar as for [display resources](Creating-Display-Resource). 
 
 ## Key naming conventions
