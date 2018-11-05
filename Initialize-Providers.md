@@ -2,9 +2,7 @@
 
 First of all, install the NuGet package [`Altairis.ConventionalMetadataProviders`](https://www.nuget.org/packages/Altairis.ConventionalMetadataProviders).
 
-**Important:** at time of writing, the package is in pre-release stage. Use the following command in Package Manager:
-
-    Install-Package Altairis.ConventionalMetadataProviders -Pre
+    Install-Package Altairis.ConventionalMetadataProviders
 
 ## Create the resource files
 
