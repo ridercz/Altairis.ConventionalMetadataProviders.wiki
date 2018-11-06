@@ -2,6 +2,7 @@ The following languages have the validation and binding resources compiled into 
 
 * English
 * Czech
+* Slovak
 
 ## What is translated
 
