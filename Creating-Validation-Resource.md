@@ -25,6 +25,7 @@ Usually you will have fairly short resource file with single message for each va
 
 Name | Value
 ---- | -----
+`Compare` | '{0}' and '{1}' do not match.
 `CreditCard` | The {0} field must contain valid card number.	
 `CustomValidation` | The {0} field is invalid.	
 `EmailAddress` | The {0} field must contain valid e-mail address.	
